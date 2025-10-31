@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Quiz Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI-Powered Custom Quiz Generator</h1>
+    <p>Enter any topic below and generate quiz questions instantly!</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <label for="topic">Enter Topic:</label>
+      <textarea id="topic" rows="5" placeholder="e.g., Artificial Intelligence, Photosynthesis, or Cloud Computing"></textarea>
+      <button id="generateBtn">Generate Quiz</button>
+    </section>
+
+    <section id="quiz-section" class="hidden">
+      <h2>Generated Quiz</h2>
+      <div id="quizContainer"></div>
+      <button id="submitBtn">Submit Answers</button>
+      <p id="result"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Custom Quiz Generator | Project by Sachin Sachdeva</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
